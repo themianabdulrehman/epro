@@ -867,6 +867,133 @@ input, textarea { font-family: var(--font-body); }
   border-radius: var(--radius-sm); padding: 14px 20px;
   font-size: 0.95rem; color: var(--text); outline: none;
   transition: border-color var(--transition);
+}/* ===== MOBILE FIXES ===== */
+
+@media(max-width: 480px) {
+
+  /* Navbar */
+  .navbar { padding: 0 4%; }
+  .nav-logo { font-size: 1.3rem; }
+
+  /* Hero */
+  .hero {
+    padding: 100px 4% 60px;
+    text-align: center;
+    min-height: auto;
+  }
+  .hero-title {
+    font-size: 2.4rem;
+    letter-spacing: -1.5px;
+  }
+  .hero-sub { font-size: 0.92rem; }
+  .hero-btns {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .btn-primary, .btn-ghost {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 20px;
+  }
+  .hero-stats {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  .stat-divider { display: none; }
+  .stat { padding: 0 12px; }
+
+  /* Categories */
+  .cat-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .cat-card { padding: 20px 10px; }
+  .cat-card i { font-size: 1.5rem; }
+  .cat-card span { font-size: 0.75rem; }
+
+  /* Filter Bar */
+  .filter-bar {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-btn { white-space: nowrap; flex-shrink: 0; }
+
+  /* Products */
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .product-img { height: 140px; font-size: 3rem; }
+  .product-name { font-size: 0.88rem; }
+  .product-price { font-size: 1rem; }
+  .product-body { padding: 12px; }
+
+  /* Deals */
+  .deals { padding: 60px 4%; }
+  .deals-inner { flex-direction: column; text-align: center; }
+  .deals-text h2 { font-size: 1.8rem; }
+  .countdown { justify-content: center; }
+  .cd-unit { min-width: 65px; padding: 10px; }
+  .cd-unit span { font-size: 1.6rem; }
+  .deals-visual { width: 100%; }
+  .deals-card { min-width: unset; }
+
+  /* Features */
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .feat-card { padding: 24px; }
+
+  /* Testimonials */
+  .testi-grid { grid-template-columns: 1fr; }
+
+  /* Newsletter */
+  .newsletter { padding: 60px 4%; }
+  .newsletter-inner { padding: 32px 20px; }
+  .newsletter-inner h2 { font-size: 1.5rem; }
+  .newsletter-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Contact */
+  .contact { padding: 60px 0; }
+  .contact-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .contact-info h2 { font-size: 1.8rem; }
+  .form-row { grid-template-columns: 1fr; }
+
+  /* Footer */
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  /* Section Headings */
+  .section-head h2 { font-size: 1.8rem; }
+  .section-head { margin-bottom: 32px; }
+
+  /* Hide cursor on mobile */
+  .cursor, .cursor-trail { display: none; }
+  body { cursor: auto; }
+  button { cursor: pointer; }
 }
 .contact-form input:focus, .contact-form textarea:focus { border-color: var(--accent); }
 .contact-form textarea { resize: none; }
