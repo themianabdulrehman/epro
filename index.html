@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ePro — Next-Gen Electronics</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-logo">e<span>Pro</span></span>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <p class="loader-text">Loading Experience...</p>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">e<span>Pro</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#deals">Deals</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon" id="searchBtn"><i class="fas fa-search"></i></button>
+      <button class="nav-icon" id="cartBtn">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+    <input type="text" class="search-input" id="searchInput" placeholder="Search products..."/>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty"><i class="fas fa-cart-plus"></i><p>Your cart is empty</p></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">Total: <span id="cartTotal">$0</span></div>
+      <button class="btn-checkout">Checkout <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </aside>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span> New arrivals just dropped
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line" data-delay="0">The Future of</span>
+        <span class="hero-line accent" data-delay="100">Electronics</span>
+        <span class="hero-line" data-delay="200">Is Here.</span>
+      </h1>
+      <p class="hero-sub" data-delay="400">
+        Discover cutting-edge gadgets, premium audio, next-gen displays, and more — all in one place.
+      </p>
+      <div class="hero-btns" data-delay="600">
+        <a href="#products" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="#features" class="btn-ghost">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p>Products</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="50">0</span><span>k+</span><p>Customers</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="4.9">0</span><span>★</span><p>Rating</p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-phone-wrap">
+        <div class="hero-phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-screen-inner">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+          </div>
+        </div>
+        <div class="phone-ring ring1"></div>
+        <div class="phone-ring ring2"></div>
+        <div class="phone-ring ring3"></div>
+        <div class="float-tag tag1"><i class="fas fa-bolt"></i> 5G Ready</div>
+        <div class="float-tag tag2"><i class="fas fa-camera"></i> 200MP</div>
+        <div class="float-tag tag3"><i class="fas fa-battery-full"></i> 5000mAh</div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Smartphones</span><span class="dot">✦</span>
+      <span>Laptops</span><span class="dot">✦</span>
+      <span>Headphones</span><span class="dot">✦</span>
+      <span>Smartwatches</span><span class="dot">✦</span>
+      <span>Cameras</span><span class="dot">✦</span>
+      <span>Gaming</span><span class="dot">✦</span>
+      <span>Tablets</span><span class="dot">✦</span>
+      <span>Audio</span><span class="dot">✦</span>
+      <span>Smartphones</span><span class="dot">✦</span>
+      <span>Laptops</span><span class="dot">✦</span>
+      <span>Headphones</span><span class="dot">✦</span>
+      <span>Smartwatches</span><span class="dot">✦</span>
+      <span>Cameras</span><span class="dot">✦</span>
+      <span>Gaming</span><span class="dot">✦</span>
+      <span>Tablets</span><span class="dot">✦</span>
+      <span>Audio</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="categories reveal-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Browse By</span>
+        <h2>Categories</h2>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card" data-cat="phones"><i class="fas fa-mobile-alt"></i><span>Phones</span></div>
+        <div class="cat-card" data-cat="laptops"><i class="fas fa-laptop"></i><span>Laptops</span></div>
+        <div class="cat-card" data-cat="audio"><i class="fas fa-headphones-alt"></i><span>Audio</span></div>
+        <div class="cat-card" data-cat="watches"><i class="fas fa-clock"></i><span>Smartwatches</span></div>
+        <div class="cat-card" data-cat="cameras"><i class="fas fa-camera"></i><span>Cameras</span></div>
+        <div class="cat-card" data-cat="gaming"><i class="fas fa-gamepad"></i><span>Gaming</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products reveal-section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Our Store</span>
+        <h2>Featured Products</h2>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="phones">Phones</button>
+        <button class="filter-btn" data-filter="laptops">Laptops</button>
+        <button class="filter-btn" data-filter="audio">Audio</button>
+        <button class="filter-btn" data-filter="watches">Watches</button>
+        <button class="filter-btn" data-filter="cameras">Cameras</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- DEALS BANNER -->
+  <section class="deals reveal-section" id="deals">
+    <div class="deals-inner">
+      <div class="deals-text">
+        <span class="section-tag">Limited Time</span>
+        <h2>Flash <span class="accent">Sale</span> — Up to 50% Off</h2>
+        <p>Don't miss our biggest sale of the year on premium electronics. Ends in:</p>
+        <div class="countdown">
+          <div class="cd-unit"><span id="cdHours">00</span><p>Hours</p></div>
+          <div class="cd-colon">:</div>
+          <div class="cd-unit"><span id="cdMins">00</span><p>Mins</p></div>
+          <div class="cd-colon">:</div>
+          <div class="cd-unit"><span id="cdSecs">00</span><p>Secs</p></div>
+        </div>
+        <a href="#products" class="btn-primary">Grab the Deal <i class="fas fa-bolt"></i></a>
+      </div>
+      <div class="deals-visual">
+        <div class="deals-card">
+          <i class="fas fa-headphones-alt"></i>
+          <p>Sony WH-1000XM5</p>
+          <div class="deal-price"><span class="old">$399</span> <span class="new">$199</span></div>
+          <span class="deal-badge">50% OFF</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features reveal-section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Why ePro</span>
+        <h2>Built for You</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feat-card">
+          <div class="feat-icon"><i class="fas fa-shipping-fast"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>Orders ship within 24 hours. Free delivery on orders above $50.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>2-Year Warranty</h3>
+          <p>Every product comes with a full manufacturer warranty for peace of mind.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon"><i class="fas fa-undo"></i></div>
+          <h3>Easy Returns</h3>
+          <p>Not satisfied? Return within 30 days — no questions asked.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon"><i class="fas fa-lock"></i></div>
+          <h3>Secure Payment</h3>
+          <p>256-bit SSL encrypted checkout. Your data is always protected.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Our expert team is available around the clock to help you.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon"><i class="fas fa-tags"></i></div>
+          <h3>Best Prices</h3>
+          <p>We price-match competitors. Always get the best deal at ePro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials reveal-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Reviews</span>
+        <h2>What Customers Say</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Ordered a laptop and it arrived in perfect condition within 2 days. Amazing service!"</p>
+          <div class="testi-author"><div class="author-avatar">A</div><div><strong>Ahmed K.</strong><span>Verified Buyer</span></div></div>
+        </div>
+        <div class="testi-card featured">
+          <div class="stars">★★★★★</div>
+          <p>"ePro has the best prices I've found anywhere online. The product quality is top-notch too!"</p>
+          <div class="testi-author"><div class="author-avatar">S</div><div><strong>Sara M.</strong><span>Verified Buyer</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Smooth checkout, great packaging, and the smartwatch works flawlessly. Highly recommend!"</p>
+          <div class="testi-author"><div class="author-avatar">J</div><div><strong>James R.</strong><span>Verified Buyer</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter reveal-section">
+    <div class="newsletter-inner">
+      <i class="fas fa-envelope-open-text newsletter-icon"></i>
+      <h2>Get <span class="accent">Exclusive</span> Deals First</h2>
+      <p>Subscribe to our newsletter and be the first to know about new arrivals and flash sales.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+      </form>
+      <p class="newsletter-note">No spam. Unsubscribe any time.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact reveal-section" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <span class="section-tag">Get in Touch</span>
+        <h2>We're Here to Help</h2>
+        <p>Have a question or need advice on a product? Our team is ready to assist.</p>
+        <div class="contact-details">
+          <div class="contact-item"><i class="fas fa-envelope"></i><span>support@epro.store</span></div>
+          <div class="contact-item"><i class="fas fa-phone"></i><span>+1 (800) ePRO-123</span></div>
+          <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>123 Tech Avenue, Silicon Valley, CA</span></div>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <input type="text" placeholder="Subject" />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">e<span>Pro</span></div>
+          <p>Your one-stop destination for the latest and greatest in consumer electronics.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">Phones</a></li>
+            <li><a href="#">Laptops</a></li>
+            <li><a href="#">Audio</a></li>
+            <li><a href="#">Gaming</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 ePro Electronics. All rights reserved.</p>
+        <div class="payment-icons">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
